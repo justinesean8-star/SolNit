@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "difficulty": "beginner",
+    "question": "Print the text: Hello, Dungeon!",
+    "expected_output": "Hello, Dungeon!",
+    "hint": "Use the print() function with the exact text.",
+    "exp_reward": 20,
+    "enemy": "Charger"
+  },
+  {
+    "id": 2,
+    "difficulty": "beginner",
+    "question": "Create a variable named 'health' set to 100, then print it.",
+    "expected_output": "100",
+    "hint": "Assign health = 100 then call print(health).",
+    "exp_reward": 20,
+    "enemy": "Charger"
+  },
+  {
+    "id": 3,
+    "difficulty": "beginner",
+    "question": "Print the sum of 7 + 3.",
+    "expected_output": "10",
+    "hint": "Use print(7 + 3).",
+    "exp_reward": 20,
+    "enemy": "Charger"
+  },
+  {
+    "id": 4,
+    "difficulty": "beginner",
+    "question": "Print numbers 1 to 5, each on a new line.",
+    "expected_output": "1\n2\n3\n4\n5",
+    "hint": "Use a for loop: for i in range(1, 6): print(i)",
+    "exp_reward": 25,
+    "enemy": "Charger"
+  },
+  {
+    "id": 5,
+    "difficulty": "intermediate",
+    "question": "Write a function 'double(n)' that returns n*2 then print double(6).",
+    "expected_output": "12",
+    "hint": "def double(n): return n*2",
+    "exp_reward": 40,
+    "enemy": "Mummy"
+  },
+  {
+    "id": 6,
+    "difficulty": "intermediate",
+    "question": "Create a list [1,2,3,4,5] and print its sum using the sum() function.",
+    "expected_output": "15",
+    "hint": "nums = [1,2,3,4,5] then print(sum(nums))",
+    "exp_reward": 40,
+    "enemy": "Mummy"
+  },
+  {
+    "id": 7,
+    "difficulty": "intermediate",
+    "question": "Print even numbers from 1 to 10, each on a new line.",
+    "expected_output": "2\n4\n6\n8\n10",
+    "hint": "Use range(2, 11, 2) or check if i % 2 == 0",
+    "exp_reward": 45,
+    "enemy": "Mummy"
+  },
+  {
+    "id": 8,
+    "difficulty": "intermediate",
+    "question": "Reverse the string 'dungeon' and print it.",
+    "expected_output": "noegnud",
+    "hint": "Use slicing: print('dungeon'[::-1])",
+    "exp_reward": 45,
+    "enemy": "Ranger"
+  },
+  {
+    "id": 9,
+    "difficulty": "advanced",
+    "question": "Print the factorial of 5 using a loop.",
+    "expected_output": "120",
+    "hint": "Multiply 1*2*3*4*5 using a loop.",
+    "exp_reward": 60,
+    "enemy": "Ranger"
+  },
+  {
+    "id": 10,
+    "difficulty": "advanced",
+    "question": "Print the first 8 Fibonacci numbers separated by commas (no spaces).",
+    "expected_output": "0,1,1,2,3,5,8,13",
+    "hint": "Start with a, b = 0, 1 and loop 8 times.",
+    "exp_reward": 70,
+    "enemy": "Tower"
+  }
+]
